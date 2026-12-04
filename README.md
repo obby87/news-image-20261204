@@ -52,6 +52,9 @@ of 1 MiB and 1024×1024 px.
   figure relayed by Amnesty International).
 - The image was read back after generating and again after resizing: every
   headline and sub-line is spelled correctly and legible at 1024 px wide.
+  The fresh generation (1920×1280) was resized to 1024×576 with PIL
+  (Lanczos resampling, JPEG quality 85) and the resized file was read back
+  again before it became the entry.
 - `main.ts` runs clean locally (`MAKEFUN_OUTPUT_DIR=out node main.ts`,
   exit 0, no picture-cap warnings) and the copied file is byte-identical
   to `entry.png` in this repository.
